@@ -182,3 +182,7 @@ python3 secret_finder.py --staged   # the repo scans itself in CI
 Test fixtures assemble their fake secrets from fragments at runtime, so the repository itself contains no literal credential and passes its own scan.
 
 Adding a rule is one line in `TIER1_RULES` plus one test.
+
+## License
+
+[MIT](LICENSE)
